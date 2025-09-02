@@ -51,7 +51,7 @@ jobs:
           name: dinkplugin-shadow
           path: release-artifacts/
       - name: Create release
-        uses: ncipollo/release-action@cdcc88a9acf3ca41c16c37bb7d21b9ad48560d87 # v1.15.0
+        uses: ncipollo/release-action@1c89adf39833729d8f85a31ccbc451b078733c80 # v1.19.1
         with:
           removeArtifacts: true
           allowUpdates: true
